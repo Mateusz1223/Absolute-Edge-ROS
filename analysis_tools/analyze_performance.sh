@@ -10,11 +10,37 @@ CAPTURE_DIR="$REPO_ROOT/performance_analysis/capture_$TIMESTAMP"
 MEM_DIR="$CAPTURE_DIR/mem"
 CPU_DIR="$CAPTURE_DIR/cpu"
 FREQ_DIR="$CAPTURE_DIR/freq"
+PYSPY_DIR="$CAPTURE_DIR/py-spy"
+PYSPY_LOG_DIR="$CAPTURE_DIR/py-spy/log"
+
+
+ENABLE_PYSPY=false
+for arg in "$@"; do
+    case "$arg" in
+        --py-spy)
+            ENABLE_PYSPY=true
+            ;;
+        -h|--help)
+            echo "Usage: $(basename "$0") [--py-spy]"
+            exit 0
+            ;;
+        *)
+            echo "Unknown argument: $arg" >&2
+            echo "Usage: $(basename "$0") [--py-spy]" >&2
+            exit 1
+            ;;
+    esac
+done
+
 
 mkdir -p "$MEM_DIR"
 mkdir -p "$CPU_DIR"
 mkdir -p "$FREQ_DIR"
 
+if $ENABLE_PYSPY; then
+    mkdir -p "$PYSPY_DIR"
+    mkdir -p "$PYSPY_LOG_DIR"
+fi
 
 EXPECTED_NODES=(
     "ball_detector"
@@ -59,6 +85,8 @@ node_pid() {
 
 stop_capture_and_plot() {
     trap '' INT TERM
+    kill -INT "${PYSPY_PIDS[@]}" 2>/dev/null
+    wait "${PYSPY_PIDS[@]}" 2>/dev/null
     kill "$MEM_PID" "$CPU_PID" "${FREQ_PIDS[@]}" 2>/dev/null
     wait
 
@@ -81,9 +109,10 @@ echo -e "Please run mission in another terminal!\n"
 
 echo -e "Waiting for all expected nodes to be running...\n"
 
-PIDS=()
+declare -A NODE_PIDS=()
 while true; do
     NODE_LIST="$(ros2 node list 2>/dev/null)"
+    NODE_PIDS=()
     PIDS=()
     MISSING=()
 
@@ -94,6 +123,7 @@ while true; do
         fi
 
         if [ -n "$pid" ]; then
+            NODE_PIDS[$node]="$pid"
             PIDS+=("$pid")
         else
             MISSING+=("$node")
@@ -125,6 +155,21 @@ for topic in "${TOPICS_TO_ANALYZE[@]}"; do
     FREQ_PIDS+=("$!")
 done
 
+PYSPY_PIDS=()
+if $ENABLE_PYSPY; then
+    for node in "${EXPECTED_NODES[@]}"; do
+        pid="${NODE_PIDS[$node]}"
+        py-spy record \
+            --function \
+            --rate 500 \
+            --nonblocking \
+            --format speedscope \
+            -o "$PYSPY_DIR/$node.json" \
+            --pid "$pid" > "$PYSPY_LOG_DIR/$node.log" 2>&1 &
+        PYSPY_PIDS+=("$!")
+    done
+fi
+
 trap stop_capture_and_plot INT TERM
 
-wait "$MEM_PID" "$CPU_PID" "${FREQ_PIDS[@]}"
+wait "$MEM_PID" "$CPU_PID" "${FREQ_PIDS[@]}" "${PYSPY_PIDS[@]}"
