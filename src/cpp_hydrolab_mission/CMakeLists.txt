@@ -5,11 +5,10 @@ if(CMAKE_COMPILER_IS_GNUCXX OR CMAKE_CXX_COMPILER_ID MATCHES "Clang")
   add_compile_options(-Wall -Wextra -Wpedantic)
 endif()
 
-# find dependencies
 find_package(ament_cmake REQUIRED)
-# uncomment the following section in order to fill in
-# further dependencies manually.
-# find_package(<dependency> REQUIRED)
+find_package(rclcpp REQUIRED)
+find_package(std_msgs REQUIRED)
+find_package(gz-transport13 REQUIRED)
 
 if(BUILD_TESTING)
   find_package(ament_lint_auto REQUIRED)
@@ -26,5 +25,19 @@ endif()
 include_directories(include)
 
 add_library(libhelpers src/libhelpers/helpers.cpp)
+
+add_executable(ball_detector src/ball_detector_node.cpp)
+ament_target_dependencies(ball_detector
+  rclcpp
+  std_msgs
+)
+target_link_libraries(ball_detector
+  libhelpers
+  gz-transport13::gz-transport13
+)
+
+install(TARGETS
+  ball_detector
+  DESTINATION lib/${PROJECT_NAME})
 
 ament_package()
