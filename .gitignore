@@ -52,3 +52,5 @@ Thumbs.db
 # ==============================
 # analyze_performance.sh saves analysis results here
 performance_analysis/
+
+Micro-XRCE-DDS-Agent
