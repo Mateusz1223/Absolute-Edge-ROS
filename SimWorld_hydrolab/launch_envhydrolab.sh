@@ -1,6 +1,25 @@
 #!/bin/bash
 set -e
 
+USE_CPP_NODES=0
+while [[ $# -gt 0 ]]; do
+    case "$1" in
+        --use_cpp_nodes)
+            USE_CPP_NODES=1
+            shift
+            ;;
+        -h|--help)
+            echo "Usage: $0 [--use_cpp_nodes]"
+            exit 0
+            ;;
+        *)
+            echo "ERROR: Unknown option: $1" >&2
+            echo "Usage: $0 [--use_cpp_nodes]" >&2
+            exit 1
+            ;;
+    esac
+done
+
 # ==========================================
 # Paths (override with environment variables)
 #   PX4_ROOT        - PX4-Autopilot checkout        (default: ~/PX4-Autopilot)
@@ -126,14 +145,19 @@ echo ""
 echo "========================================"
 echo "6. Launching HydroLab mission"
 echo "========================================"
+LAUNCH_ARGS=()
+if [ "$USE_CPP_NODES" = "1" ]; then
+    LAUNCH_ARGS+=(use_cpp_nodes:=true)
+fi
+
 if [ "$LAUNCH_MISSION" = "1" ]; then
     cd "$REPO_ROOT"
     source /opt/ros/jazzy/setup.bash
-    ros2 launch hydrolab_mission system_launch.py &
+    ros2 launch hydrolab_mission system_launch.py "${LAUNCH_ARGS[@]}" &
 else
     echo "LAUNCH_MISSION=0: mission not started. Start it in another terminal:"
     echo "  source /opt/ros/jazzy/setup.bash"
-    echo "  ros2 launch hydrolab_mission system_launch.py config_dir:=$HYDROLAB_CONFIG_DIR"
+    echo "  ros2 launch hydrolab_mission system_launch.py config_dir:=$HYDROLAB_CONFIG_DIR ${LAUNCH_ARGS[*]}"
 fi
 
 echo ""
