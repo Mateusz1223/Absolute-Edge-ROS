@@ -22,11 +22,20 @@ def _require_file_exists(path):
         raise RuntimeError(f'Required config file not found: {path}')
 
 
+def _parse_bool(value: str) -> bool:
+    return value.strip().lower() in ('1', 'true', 'yes', 'on')
+
+
 def _launch_setup(context, *args, **kwargs):
     pkg_name = 'hydrolab_mission'
     config_dir = LaunchConfiguration('config_dir').perform(context).strip()
     mission_params_override = LaunchConfiguration('mission_params').perform(context).strip()
     camera_params_override = LaunchConfiguration('camera_config').perform(context).strip()
+    use_cpp_nodes = _parse_bool(
+        LaunchConfiguration('use_cpp_nodes').perform(context)
+    )
+
+    ball_detector_pkg = 'cpp_hydrolab_mission' if use_cpp_nodes else pkg_name
 
     mission_params_file = _resolve_config_path(
         mission_params_override,
@@ -82,7 +91,7 @@ def _launch_setup(context, *args, **kwargs):
     )
 
     ball_detector_node = Node(
-        package=pkg_name,
+        package=ball_detector_pkg,
         executable='ball_detector',
         name='ball_detector',
         output='screen',
@@ -136,6 +145,11 @@ def generate_launch_description():
             'camera_config',
             default_value='',
             description='Optional full path to camera_config.yaml',
+        ),
+        DeclareLaunchArgument(
+            'use_cpp_nodes',
+            default_value='false',
+            description='If true, launch all implemented nodes from cpp_hydrolab_mission instead of hydrolab_mission.',
         ),
         OpaqueFunction(function=_launch_setup),
     ])
