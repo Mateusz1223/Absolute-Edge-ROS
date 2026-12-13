@@ -26,7 +26,13 @@ endif()
 
 include_directories(include)
 
-add_library(libhelpers src/libhelpers/helpers.cpp)
+add_library(libhelpers
+  src/libhelpers/helpers.cpp
+  src/libhelpers/window_manager.cpp
+)
+target_link_libraries(libhelpers PUBLIC
+  ${OpenCV_LIBS}
+)
 
 add_executable(ball_detector src/ball_detector_node.cpp)
 ament_target_dependencies(ball_detector
