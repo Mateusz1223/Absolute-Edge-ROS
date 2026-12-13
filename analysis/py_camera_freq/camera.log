@@ -1,0 +1,392 @@
+
+
+interval [0]:    0.0893475s
+interval [1]:    0.180934s
+interval [2]:    0.170515s
+interval [3]:    0.176728s
+interval [4]:    0.16511s
+interval [5]:    0.167374s
+interval [6]:    0.161035s
+interval [7]:    0.166696s
+interval [8]:    0.181093s
+interval [9]:    0.156101s
+average rate: 6.1922
+min: 0.0893475s max: 0.181093s std dev: 0.0252678s window: 10
+
+
+interval [0]:    0.145619s
+interval [1]:    0.16872s
+interval [2]:    0.162331s
+interval [3]:    0.180965s
+interval [4]:    0.145496s
+interval [5]:    0.181463s
+interval [6]:    0.149606s
+interval [7]:    0.175223s
+interval [8]:    0.16439s
+interval [9]:    0.156204s
+average rate: 6.13491
+min: 0.145496s max: 0.181463s std dev: 0.01297s window: 10
+
+
+interval [0]:    0.171482s
+interval [1]:    0.157409s
+interval [2]:    0.1495s
+interval [3]:    0.165027s
+interval [4]:    0.141316s
+interval [5]:    0.170105s
+interval [6]:    0.166227s
+interval [7]:    0.167035s
+interval [8]:    0.180136s
+interval [9]:    0.226367s
+average rate: 5.90109
+min: 0.141316s max: 0.226367s std dev: 0.0217455s window: 10
+
+
+interval [0]:    0.180783s
+interval [1]:    0.180823s
+interval [2]:    0.17532s
+interval [3]:    0.161584s
+interval [4]:    0.167781s
+interval [5]:    0.16309s
+interval [6]:    0.16262s
+interval [7]:    0.161547s
+interval [8]:    0.144723s
+interval [9]:    0.156013s
+average rate: 6.04491
+min: 0.144723s max: 0.180823s std dev: 0.0106615s window: 10
+
+
+interval [0]:    0.156976s
+interval [1]:    0.141868s
+interval [2]:    0.145142s
+interval [3]:    0.148925s
+interval [4]:    0.147277s
+interval [5]:    0.147111s
+interval [6]:    0.142065s
+interval [7]:    0.163345s
+interval [8]:    0.174614s
+interval [9]:    0.166772s
+average rate: 6.5185
+min: 0.141868s max: 0.174614s std dev: 0.010804s window: 10
+
+
+interval [0]:    0.137704s
+interval [1]:    0.141606s
+interval [2]:    0.141121s
+interval [3]:    0.141082s
+interval [4]:    0.17099s
+interval [5]:    0.141344s
+interval [6]:    0.15252s
+interval [7]:    0.147903s
+interval [8]:    0.172222s
+interval [9]:    0.153608s
+average rate: 6.66622
+min: 0.137704s max: 0.172222s std dev: 0.0118875s window: 10
+
+
+interval [0]:    0.129005s
+interval [1]:    0.153334s
+interval [2]:    0.131551s
+interval [3]:    0.143161s
+interval [4]:    0.187261s
+interval [5]:    0.148235s
+interval [6]:    0.145953s
+interval [7]:    0.136149s
+interval [8]:    0.167791s
+interval [9]:    0.121562s
+average rate: 6.83059
+min: 0.121562s max: 0.187261s std dev: 0.0185322s window: 10
+
+
+interval [0]:    0.135185s
+interval [1]:    0.137978s
+interval [2]:    0.135611s
+interval [3]:    0.132322s
+interval [4]:    0.132683s
+interval [5]:    0.148655s
+interval [6]:    0.132714s
+interval [7]:    0.151648s
+interval [8]:    0.138422s
+interval [9]:    0.134553s
+average rate: 7.24758
+min: 0.132322s max: 0.151648s std dev: 0.00643372s window: 10
+
+
+interval [0]:    0.152023s
+interval [1]:    0.134146s
+interval [2]:    0.149762s
+interval [3]:    0.173447s
+interval [4]:    0.163431s
+interval [5]:    0.150059s
+interval [6]:    0.145704s
+interval [7]:    0.149751s
+interval [8]:    0.129828s
+interval [9]:    0.156782s
+average rate: 6.64481
+min: 0.129828s max: 0.173447s std dev: 0.0120608s window: 10
+
+
+interval [0]:    0.127996s
+interval [1]:    0.15673s
+interval [2]:    0.129865s
+interval [3]:    0.146037s
+interval [4]:    0.136853s
+interval [5]:    0.126183s
+interval [6]:    0.138083s
+interval [7]:    0.140483s
+interval [8]:    0.141386s
+interval [9]:    0.160049s
+average rate: 7.12422
+min: 0.126183s max: 0.160049s std dev: 0.0108186s window: 10
+
+
+interval [0]:    0.167401s
+interval [1]:    0.136971s
+interval [2]:    0.141232s
+interval [3]:    0.13591s
+interval [4]:    0.134098s
+interval [5]:    0.150531s
+interval [6]:    0.20436s
+interval [7]:    0.164823s
+interval [8]:    0.137706s
+interval [9]:    0.176884s
+average rate: 6.45197
+min: 0.134098s max: 0.20436s std dev: 0.0219102s window: 10
+
+
+interval [0]:    0.14692s
+interval [1]:    0.132734s
+interval [2]:    0.136477s
+interval [3]:    0.129252s
+interval [4]:    0.14177s
+interval [5]:    0.160521s
+interval [6]:    0.164289s
+interval [7]:    0.128761s
+interval [8]:    0.145809s
+interval [9]:    0.138996s
+average rate: 7.01494
+min: 0.128761s max: 0.164289s std dev: 0.0115703s window: 10
+
+
+interval [0]:    0.173372s
+interval [1]:    0.138225s
+interval [2]:    0.131118s
+interval [3]:    0.156825s
+interval [4]:    0.142569s
+interval [5]:    0.144121s
+interval [6]:    0.139947s
+interval [7]:    0.207208s
+interval [8]:    0.13932s
+interval [9]:    0.135928s
+average rate: 6.62852
+min: 0.131118s max: 0.207208s std dev: 0.0220368s window: 10
+
+
+interval [0]:    0.16065s
+interval [1]:    0.164922s
+interval [2]:    0.159324s
+interval [3]:    0.1557s
+interval [4]:    0.160131s
+interval [5]:    0.15277s
+interval [6]:    0.147549s
+interval [7]:    0.158747s
+interval [8]:    0.175091s
+interval [9]:    0.223581s
+average rate: 6.02968
+min: 0.147549s max: 0.223581s std dev: 0.0204475s window: 10
+
+
+interval [0]:    0.142579s
+interval [1]:    0.146139s
+interval [2]:    0.145653s
+interval [3]:    0.151395s
+interval [4]:    0.176154s
+interval [5]:    0.140798s
+interval [6]:    0.191252s
+interval [7]:    0.17908s
+interval [8]:    0.219645s
+interval [9]:    0.188952s
+average rate: 5.94655
+min: 0.140798s max: 0.219645s std dev: 0.025446s window: 10
+
+
+interval [0]:    0.19768s
+interval [1]:    0.270407s
+interval [2]:    0.26102s
+interval [3]:    0.360613s
+interval [4]:    0.382558s
+interval [5]:    0.344612s
+interval [6]:    0.332123s
+interval [7]:    0.31842s
+interval [8]:    0.287303s
+interval [9]:    0.30414s
+average rate: 3.26917
+min: 0.19768s max: 0.382558s std dev: 0.0515243s window: 10
+
+
+interval [0]:    0.229514s
+interval [1]:    0.248999s
+interval [2]:    0.254172s
+interval [3]:    0.178941s
+interval [4]:    0.187574s
+interval [5]:    0.227962s
+interval [6]:    0.208623s
+interval [7]:    0.199051s
+interval [8]:    0.195932s
+interval [9]:    0.214398s
+average rate: 4.66165
+min: 0.178941s max: 0.254172s std dev: 0.0240377s window: 10
+
+
+interval [0]:    0.226593s
+interval [1]:    0.255631s
+interval [2]:    0.24528s
+interval [3]:    0.239092s
+interval [4]:    0.251599s
+interval [5]:    0.24054s
+interval [6]:    0.237344s
+interval [7]:    0.246272s
+interval [8]:    0.246494s
+interval [9]:    0.245452s
+average rate: 4.10796
+min: 0.226593s max: 0.255631s std dev: 0.00766998s window: 10
+
+
+interval [0]:    0.272615s
+interval [1]:    0.225074s
+interval [2]:    0.223459s
+interval [3]:    0.243125s
+interval [4]:    0.203898s
+interval [5]:    0.228763s
+interval [6]:    0.20659s
+interval [7]:    0.242948s
+interval [8]:    0.27847s
+interval [9]:    0.245142s
+average rate: 4.21926
+min: 0.203898s max: 0.27847s std dev: 0.0235401s window: 10
+
+
+interval [0]:    0.222573s
+interval [1]:    0.192906s
+interval [2]:    0.187966s
+interval [3]:    0.197814s
+interval [4]:    0.208776s
+interval [5]:    0.200879s
+interval [6]:    0.228732s
+interval [7]:    0.208363s
+interval [8]:    0.186332s
+interval [9]:    0.195857s
+average rate: 4.92563
+min: 0.186332s max: 0.228732s std dev: 0.0133997s window: 10
+
+
+interval [0]:    0.180607s
+interval [1]:    0.16821s
+interval [2]:    0.21398s
+interval [3]:    0.162389s
+interval [4]:    0.17893s
+interval [5]:    0.175842s
+interval [6]:    0.250627s
+interval [7]:    0.205178s
+interval [8]:    0.206719s
+interval [9]:    0.175694s
+average rate: 5.21329
+min: 0.162389s max: 0.250627s std dev: 0.0256526s window: 10
+
+
+interval [0]:    0.236172s
+interval [1]:    0.192499s
+interval [2]:    0.16564s
+interval [3]:    0.168869s
+interval [4]:    0.180324s
+interval [5]:    0.185281s
+interval [6]:    0.191043s
+interval [7]:    0.29509s
+interval [8]:    0.373459s
+interval [9]:    0.334597s
+average rate: 4.30483
+min: 0.16564s max: 0.373459s std dev: 0.071424s window: 10
+
+
+interval [0]:    0.316831s
+interval [1]:    0.291853s
+interval [2]:    0.312095s
+interval [3]:    0.332629s
+interval [4]:    0.317581s
+interval [5]:    0.281184s
+interval [6]:    0.265319s
+interval [7]:    0.29235s
+interval [8]:    0.291204s
+interval [9]:    0.283878s
+average rate: 3.35017
+min: 0.265319s max: 0.332629s std dev: 0.0194927s window: 10
+
+
+interval [0]:    0.272941s
+interval [1]:    0.387185s
+interval [2]:    0.362206s
+interval [3]:    0.318049s
+interval [4]:    0.304593s
+interval [5]:    0.739289s
+interval [6]:    0.267044s
+interval [7]:    0.293748s
+interval [8]:    0.274002s
+interval [9]:    0.291063s
+average rate: 2.84891
+min: 0.267044s max: 0.739289s std dev: 0.134679s window: 10
+
+
+interval [0]:    0.264291s
+interval [1]:    0.315244s
+interval [2]:    0.248454s
+interval [3]:    0.300406s
+interval [4]:    0.268056s
+interval [5]:    0.255479s
+interval [6]:    0.256848s
+interval [7]:    0.265126s
+interval [8]:    0.270576s
+interval [9]:    0.251747s
+average rate: 3.70888
+min: 0.248454s max: 0.315244s std dev: 0.0205227s window: 10
+
+
+interval [0]:    0.292729s
+interval [1]:    0.287303s
+interval [2]:    0.27009s
+interval [3]:    0.262433s
+interval [4]:    0.2763s
+interval [5]:    0.28073s
+interval [6]:    0.275126s
+interval [7]:    0.272659s
+interval [8]:    0.255612s
+interval [9]:    0.252994s
+average rate: 3.66841
+min: 0.252994s max: 0.292729s std dev: 0.0122073s window: 10
+
+
+interval [0]:    0.24957s
+interval [1]:    0.274897s
+interval [2]:    0.302742s
+interval [3]:    0.263447s
+interval [4]:    0.279813s
+interval [5]:    0.264172s
+interval [6]:    0.2461s
+interval [7]:    0.27224s
+interval [8]:    0.254156s
+interval [9]:    0.232108s
+average rate: 3.78896
+min: 0.232108s max: 0.302742s std dev: 0.0189225s window: 10
+
+
+interval [0]:    0.275988s
+interval [1]:    0.242645s
+interval [2]:    0.271384s
+interval [3]:    0.274153s
+interval [4]:    0.302727s
+interval [5]:    0.308464s
+interval [6]:    0.279437s
+interval [7]:    0.3038s
+interval [8]:    0.317502s
+interval [9]:    0.307885s
+average rate: 3.46743
+min: 0.242645s max: 0.317502s std dev: 0.0221178s window: 10
