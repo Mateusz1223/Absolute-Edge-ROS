@@ -13,6 +13,8 @@
 #include <opencv2/core/mat.hpp>
 #include <opencv2/imgproc.hpp>
 
+#include <libhelpers/window_manager.h>
+
 
 using namespace std::chrono_literals;
 
@@ -67,6 +69,8 @@ private:
 	std::chrono::steady_clock::duration publish_interval_ { std::chrono::milliseconds(100) };
 	double min_detection_area_px_ { 80.0 };
 	bool show_debug_view_ { false };
+
+	std::unique_ptr<libhelpers::OpenCVWindowManager> window_manager_;
 
 	// gazebo image handling
 	gz::transport::Node gz_node_;
