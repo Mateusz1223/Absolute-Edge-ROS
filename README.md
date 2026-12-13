@@ -79,6 +79,11 @@ cd SimWorld_hydrolab
 ./launch_envhydrolab.sh
 ```
 
+In order to run Hydrolab mission with substitute C++ nodes use:
+```bash
+./launch_envhydrolab.sh --use_cpp_nodes
+````
+
 Żeby uruchamiać misję osobno (np. przy pomiarach albo podmianie węzłów), zakomentuj w skrypcie linię `ros2 launch hydrolab_mission system_launch.py &` i w drugim terminalu uruchom:
 
 ```bash
