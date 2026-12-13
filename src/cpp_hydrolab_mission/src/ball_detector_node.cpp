@@ -1,8 +1,5 @@
 #include <cpp_hydrolab_mission/ball_detector_node.h>
 
-#include <opencv2/highgui.hpp>
-#include <opencv2/imgproc.hpp>
-
 #include <libhelpers/helpers.h>
 
 
@@ -51,6 +48,10 @@ BallDetectorNode::BallDetectorNode() :
 			std::max(this->get_parameter("min_detection_area_px").as_double(), 1.0);
 	show_debug_view_ = this->get_parameter("show_debug_view").as_bool();
 
+	if (show_debug_view_) {
+		window_manager_ = std::make_unique<libhelpers::OpenCVWindowManager>("Ball Detector");
+	}
+
 	if (camera_topic_.empty()) {
 		camera_topic_ = "/world/" + world_name_ + "/model/" + camera_model_name_ +
 				"/link/camera_link/sensor/camera/image";
@@ -71,13 +72,7 @@ BallDetectorNode::BallDetectorNode() :
 	}
 }
 
-BallDetectorNode::~BallDetectorNode()
-{
-	if (show_debug_view_) {
-		cv::destroyAllWindows();
-		cv::waitKey(1);
-	}
-}
+BallDetectorNode::~BallDetectorNode() { }
 
 BallDetectorNode::COLOR BallDetectorNode::string_to_color(const std::string &color)
 {
@@ -131,8 +126,7 @@ void BallDetectorNode::request_callback(const std_msgs::msg::String::SharedPtr m
 		RCLCPP_INFO(this->get_logger(), "Ball detection disabled.");
 
 		if (show_debug_view_) {
-			cv::destroyAllWindows();
-			cv::waitKey(1);
+			window_manager_->close_window();
 		}
 
 		return;
@@ -493,8 +487,7 @@ void BallDetectorNode::show_debug_frame(
 			2,
 			cv::LINE_AA);
 
-	cv::imshow("Ball Detector", debug_frame);
-	cv::waitKey(1);
+	window_manager_->display_frame(debug_frame);
 }
 
 
